@@ -192,6 +192,16 @@
   animation: dawn 5s ease-in-out infinite;
 }
 
+.reel-frames,
+.reel-holes {
+  animation: reel 6s linear infinite;
+}
+
+@keyframes reel {
+  from { transform: translateX(0); }
+  to { transform: translateX(-90px); }
+}
+
 @keyframes dawn {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(1.2px); }
@@ -252,7 +262,9 @@
   .drone,
   .rotors,
   .signal path,
-  .dawn {
+  .dawn,
+  .reel-frames,
+  .reel-holes {
     animation: none;
   }
 }
